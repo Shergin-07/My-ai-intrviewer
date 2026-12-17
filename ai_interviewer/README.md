@@ -46,6 +46,13 @@ From the project root:
 streamlit run app.py
 ```
 
+## Streamlit deployment
+
+- Deploy `app.py` as the main file.
+- Add the repository-root `requirements.txt` to the deployment environment.
+- In Streamlit Community Cloud, add `GROQ_API_KEY` and any Beyond Presence values under **Settings > Secrets**.
+- The app works without provider keys; Groq features use local fallbacks and Beyond Presence remains unavailable until configured.
+
 ## Beyond Presence
 
 Video mode is available only after provider access is verified and configuration is supplied:

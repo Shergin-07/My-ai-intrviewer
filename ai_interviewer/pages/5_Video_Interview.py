@@ -1,6 +1,4 @@
 import streamlit as st
-import streamlit.components.v1 as components
-
 from ai_interviewer.config import get_settings
 from ai_interviewer.services.avatar_service import AvatarService
 
@@ -34,7 +32,7 @@ def render():
             st.rerun()
         return
 
-    components.iframe(session.embed_url, height=520, scrolling=False)
+    st.iframe(session.embed_url, height=520, scrolling=False, alt="Beyond Presence interview avatar")
     st.info(
         "The application keeps interview questions, answers and evaluation in Python. "
         "End the provider session before leaving this screen."
